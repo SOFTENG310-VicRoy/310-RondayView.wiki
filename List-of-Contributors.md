@@ -11,9 +11,9 @@ Group 8:
     Michael Hardy (mhardy88)
 
 Group 6:
-| Name            | GitHub | Feature               |
+| Name            | GitHub Username | Feature               |
 |-----------------|---------------------------|-----------------------|
-| Troy Murdoch | tmur647 | Detailed Events Page & UI & Bug Fixes |
+| Troy Murdoch | tmur647 | Detailed Events Page & UI/UX & Bug Fixes |
 | Daniel Eir      | deir905 | Android Date Time Picker & Viewing Friend's Events|
 | Yizheng Xing   | Yxin-KaiByz | Popular Events & Bug Fixes        |
 | Nathan Bell    | nbel806 | Bug Fixes & Refactor         |
