@@ -1,4 +1,5 @@
 # Group 6's Meeting Minutes:
+Most communication was done through the team group chat as it allowed for asynchronous collaboration, ensuring team members could participate and contribute to discussions at their convenience. This approach also minimised disruptions and allowed everyone to focus on their tasks without constantly being pulled into meetings. Overall, our chat-based communication method proved to be efficient and effective for our team's workflow.
 ## Meeting 1
 Title: Assignment 2 Introduction and delegation of tasks <br>
 Date: 09/21/2023, 12:00pm <br>
