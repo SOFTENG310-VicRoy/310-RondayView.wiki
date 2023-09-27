@@ -22,5 +22,25 @@ RondayView (pronounced as “Rendezvous”) is an innovative and compelling mobi
 * Sonarcloud to check main branch and pull requests
 * Sonarlint installed on local device to lint is highly recommended
 
+## List of Contributors
+A big thank you to the teams that have worked hard on RondayView and brought this project to the community!
+
+Group 8:
+
+    Jackson Schofield (Jackson-Schofield)
+    Ben Martin (bmar268)
+    Devesh Duptala (duptala)
+    Ariel Wang (arielyxw)
+    Emily Zou (boxy8)
+    Michael Hardy (mhardy88)
+
+Group 6:
+
+    Troy Murdoch (tmur647)
+    Daniel Eir (deir905)
+    Yizheng Xing (Yxin-KaiByz)
+    Yuqi Xing (yxin202)
+    Nathan Bell (nbel806)
+
 ## FAQ
 ANY FAQS
