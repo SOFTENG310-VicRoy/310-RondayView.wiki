@@ -28,7 +28,7 @@ ANY FAQS
 ## Contributions A3
 Nathan - switched to google sign in, move popular events to own page to fix swiping
 
-Eric - add ratings to comments, added rating view
+Eric - add ratings to comments, added rating view, use new way to display rating
 
 James - add private groups which can have events that you only see if in the private group, add ability leave private groups, add status on events(whether private belonging to a group or public)
 
