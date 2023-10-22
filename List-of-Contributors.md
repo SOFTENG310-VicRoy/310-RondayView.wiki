@@ -13,8 +13,8 @@ Group 8:
 Group 6:
 | Name            | GitHub Username | Feature               |
 |-----------------|---------------------------|-----------------------|
-| Troy Murdoch | tmur647 | Detailed Events Page & UI/UX & Bug Fixes |
-| Daniel Eir      | deir905 | Android Date Time Picker & Viewing Friend's Events|
-| Yizheng Xing   | Yxin-KaiByz | Popular Events & Bug Fixes        |
-| Nathan Bell    | nbel806 | Bug Fixes & Refactor         |
-| Yuqi Xing     | yxin202 |           |
+| Troy Murdoch | tmur647 | Detailed Events Page & UI/UX & Bug Fixes & Calender & Comments |
+| Daniel Eir      | deir905 | Android Date Time Picker & Viewing Friend's Events & Bug Fixes & Similar Events |
+| Yizheng Xing   | Yxin-KaiByz | Popular Events & Bug Fixes & Private Events / Groups      |
+| Nathan Bell    | nbel806 | Bug Fixes & Refactor & UI/UX & Google Sign-in         |
+| Yuqi Xing     | yxin202 | Ratings & Bug Fixes |
