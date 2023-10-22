@@ -32,6 +32,6 @@ Eric - add ratings to comments, added rating view, use new way to display rating
 
 James - add private groups which can have events that you only see if in the private group, add ability leave private groups, add status on events(whether private belonging to a group or public)
 
-Daniel - bug fixes with home fragment and popular events, add suggested similar events to detailed page, 
+Daniel - bug fixes with home fragment and popular events, add suggested similar events to detailed page
 
 Troy - add comments, add calendar notification for event, fix for clicking events to take to detailed page
